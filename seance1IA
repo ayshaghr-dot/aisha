@@ -1,0 +1,390 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNPeEPINy/vaR0XRmfqwlhC",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/ayshaghr-dot/aisha/blob/main/seance1IA\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KDSsckG7XxT5",
+        "outputId": "823863e7-e841-42ff-e777-ff6147b21498"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['violet', 'noir', 'bleu']\n",
+            "['bleu']\n"
+          ]
+        }
+      ],
+      "source": [
+        "couleurs=['rouge','noir','vert']\n",
+        "couleurs[0]='violet'\n",
+        "couleurs[2]='bleu'\n",
+        "print(couleurs)\n",
+        "couleurs.remove('noir')\n",
+        "del couleurs[0:1]\n",
+        "print(couleurs)\n",
+        "del couleurs\n",
+        "\n",
+        "\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "fruits=['pomme','banane','orange']\n",
+        "print(len(fruits))\n",
+        "\n",
+        "for fruit in fruits:\n",
+        "  print(fruit)\n",
+        "print('kiwi'in fruits)\n",
+        "\n",
+        "fruits.sort()\n",
+        "print(fruits)\n",
+        "\n",
+        "fruits.reverse()\n",
+        "print(fruits)\n",
+        "\n",
+        "if 'banane' in fruits:\n",
+        "  position=fruits.index('banane')\n",
+        "  print(position)\n",
+        "\n",
+        "fruits.pop(0)\n",
+        "print(fruits)\n",
+        "\n",
+        "fruits.remove('orange')\n",
+        "print(fruits)\n",
+        "\n",
+        "fruits.append('anzasa')\n",
+        "print(fruits)\n",
+        "\n",
+        "fruits.insert(1,'kiwi')\n",
+        "print(fruits)\n",
+        "\n",
+        "fruits.extend(['mangue','avocat'])\n",
+        "print(fruits)\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ol1q_chSceOV",
+        "outputId": "f14981ff-4523-49a8-fcc5-4d62b8a6461e"
+      },
+      "execution_count": 21,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "3\n",
+            "pomme\n",
+            "banane\n",
+            "orange\n",
+            "False\n",
+            "['banane', 'orange', 'pomme']\n",
+            "['pomme', 'orange', 'banane']\n",
+            "2\n",
+            "['orange', 'banane']\n",
+            "['banane']\n",
+            "['banane', 'anzasa']\n",
+            "['banane', 'kiwi', 'anzasa']\n",
+            "['banane', 'kiwi', 'anzasa', 'mangue', 'avocat']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "liste=[17,38,10,25,72]\n",
+        "print(liste)\n",
+        "\n",
+        "liste.sort()\n",
+        "print(liste)\n",
+        "\n",
+        "liste.append(12)\n",
+        "print(liste)\n",
+        "\n",
+        "liste.reverse()\n",
+        "print(liste)\n",
+        "\n",
+        "print(liste.index(17))\n",
+        "\n",
+        "\n",
+        "if 38 in liste:\n",
+        "  position=liste.index(38)\n",
+        "  print(position)\n",
+        "\n",
+        "  liste.pop(2)\n",
+        "  print(liste)\n",
+        "\n",
+        "\n",
+        "print(liste)\n",
+        "print(liste[1:4])\n",
+        "print(liste[:2])\n",
+        "print(liste[2:])\n",
+        "print(liste[:])\n",
+        "print(liste[-1])\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "suywFARRh59m",
+        "outputId": "0eb02df8-1914-45c1-f139-524653b22faa"
+      },
+      "execution_count": 53,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[17, 38, 10, 25, 72]\n",
+            "[10, 17, 25, 38, 72]\n",
+            "[10, 17, 25, 38, 72, 12]\n",
+            "[12, 72, 38, 25, 17, 10]\n",
+            "4\n",
+            "2\n",
+            "[12, 72, 25, 17, 10]\n",
+            "[12, 72, 25, 17, 10]\n",
+            "[72, 25, 17]\n",
+            "[12, 72]\n",
+            "[25, 17, 10]\n",
+            "[12, 72, 25, 17, 10]\n",
+            "10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "d={'canada':'ottawa'} #ici {'canada':'ottawa'} a lindice 0 cest tout un ensemble /canda est la cle et ottawa est la valeur\n",
+        "print(d)\n",
+        "d['italie']='naples'\n",
+        "d['italie']='rome'\n",
+        "print(d)\n",
+        "\n",
+        "d.update({'france':'paris'})\n",
+        "print(list(d.items()))\n",
+        "\n",
+        "del d['canada']\n",
+        "print(d)\n",
+        "\n",
+        "print(d.pop('france'))\n",
+        " #ici pop travail avec lindice mais ici france est lindice de paris on a pas dindice sous forme de nombre\n",
+        " #pop avant de supprimer un element elle affiche sa valeur\n",
+        "print(d)\n",
+        "\n",
+        "d.clear()\n",
+        "print(d)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "r5BpAkPRqBeU",
+        "outputId": "f2100847-48c5-4e44-83da-b18aae1ae8e4"
+      },
+      "execution_count": 58,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "{'canada': 'ottawa'}\n",
+            "{'canada': 'ottawa', 'italie': 'rome'}\n",
+            "[('canada', 'ottawa'), ('italie', 'rome'), ('france', 'paris')]\n",
+            "{'italie': 'rome', 'france': 'paris'}\n",
+            "paris\n",
+            "{'italie': 'rome'}\n",
+            "{}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "dic={'nom':'alice','age':21,'major':'data science'}\n",
+        "print(dic)\n",
+        "print(dic['nom'])\n",
+        "\n",
+        "print(list(dic.keys()))\n",
+        "\n",
+        "print(list(dic.values()))\n",
+        "\n",
+        "dic['age']=22\n",
+        "dic.update({'graduation year':2025})#on lutilise pour supprimer la valeur par celle ajoute\n",
+        "dic['graduation year']=2025\n",
+        "print(dic)\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KncVS2P80SwR",
+        "outputId": "6da1aa48-56ea-4b0a-9cf6-a984a9a607cf"
+      },
+      "execution_count": 74,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "{'nom': 'alice', 'age': 21, 'major': 'data science'}\n",
+            "alice\n",
+            "['nom', 'age', 'major']\n",
+            "['alice', 21, 'data science']\n",
+            "{'nom': 'alice', 'age': 22, 'major': 'data science', 'graduation year': 2025}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nombres = {2, 4, 6, 6, 2, 8}\n",
+        "print(nombres)\n",
+        "nombres.discard(4)\n",
+        "print(nombres)\n",
+        "vide = set()\n",
+        "\n",
+        "\n",
+        "mixte = {'python', 101, (1, 2)}\n",
+        "print(sorted(nombres))\n",
+        "print('python' in mixte)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VLYgmilZ5ZMx",
+        "outputId": "5d165331-c3a4-403c-c7be-adfdf9a38a91"
+      },
+      "execution_count": 81,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "{8, 2, 4, 6}\n",
+            "{8, 2, 6}\n",
+            "[2, 6, 8]\n",
+            "True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a={1,2,3,4,5}\n",
+        "b={4,5,6,7,8}\n",
+        "print(sorted(a|b))\n",
+        "print(sorted(a-b))\n",
+        "print(sorted(a^b))\n"
+      ],
+      "metadata": {
+        "id": "snBVgizt7Q6T"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "pour une liste simple dic=[]/\n",
+        "\n",
+        "pour un dictionnaire dic{}/\n",
+        "\n",
+        "pour un tuple dic=()/\n",
+        "\n",
+        "je peux rien changer dans la liste"
+      ],
+      "metadata": {
+        "id": "JRFf742W9qiP"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "t=(1,2,3)\n",
+        "l=list(t)\n",
+        "l.append(4)\n",
+        "print(l)\n",
+        "t2=tuple(l)\n",
+        "print(t2)\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eAdiG5nx-Lnb",
+        "outputId": "3d40df5e-c976-4af5-b367-f2a19acd7104"
+      },
+      "execution_count": 95,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1, 2, 3, 4]\n",
+            "(1, 2, 3, 4)\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
